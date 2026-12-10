@@ -1,6 +1,5 @@
 package com.example.gearhub.model;
 
-/** Đánh giá sản phẩm của người dùng lưu trong bảng SQLite reviews. */
 public class Review {
     private final long id;
     private final int productId;
